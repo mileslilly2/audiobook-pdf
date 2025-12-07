@@ -15,3 +15,4 @@ This repo is structured for a **zero-hosting-cost** commercial audiobook app:
 - TTS: BYOK (Bring Your Own Key) for **Grok TTS** (user provides their own key).
 
 This keeps your monthly hosting cost at **$0** until you scale.
+# audiobook-pdf
